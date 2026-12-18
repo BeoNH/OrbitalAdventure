@@ -1,0 +1,27 @@
+{
+  "host": "127.0.0.1",
+  "port": 21035,
+  "portMode": "project",
+  "clientConfigEntries": {
+    "claude_code": {
+      "serverName": "cocos-orbitaladven-4f47bb",
+      "url": "http://127.0.0.1:21035/mcp/project/4f47bb2b7c228910968fba0b/",
+      "configPath": "C:\\Users\\hoang\\.claude.json",
+      "projectIdentity": "4f47bb2b7c228910968fba0b"
+    }
+  },
+  "toolProfile": "full",
+  "enabledTools": [],
+  "disabledTools": [],
+  "enabledToolCategories": [],
+  "disabledToolCategories": [],
+  "enableSessions": false,
+  "enableConsoleLogging": true,
+  "executeJavascriptSafetyChecks": true,
+  "autostart": true,
+  "maxInteractionLogEntries": 50,
+  "lastClientTargetId": "claude_code",
+  "activeToolProfileName": "",
+  "savedToolProfiles": [],
+  "language": "auto"
+}

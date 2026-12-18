@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cocos": {
+      "type": "http",
+      "url": "http://127.0.0.1:21035/mcp/project/4f47bb2b7c228910968fba0b/"
+    }
+  }
+}
